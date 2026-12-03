@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thai Kitchen รวม 4 เมนูอาหารไทย พร้อมวัตถุดิบและวิธีทำ">
+  <title>Thai Kitchen | สูตรอาหารไทยทำง่าย</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="เมนูหลัก">
+      <a class="logo" href="#home"><span class="logo-mark">T</span> Thai Kitchen</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">หน้าแรก</a>
+        <a href="#recipes">เมนูอาหาร</a>
+        <a href="#about">เกี่ยวกับเรา</a>
+        <a href="#tips">เคล็ดลับ</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="เปลี่ยนธีม">
+        <span id="themeIcon">🌙</span><span id="themeText">Dark mode</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">COOK • SHARE • ENJOY</p>
+        <h1>เสน่ห์อาหารไทย<br><span>ทำเองได้ที่บ้าน</span></h1>
+        <p class="hero-description">รวม 4 เมนูยอดนิยม พร้อมวัตถุดิบและขั้นตอนการทำแบบเข้าใจง่าย<br>ไม่ว่าคุณจะเป็นมือใหม่ก็เริ่มเข้าครัวได้เลย</p>
+        <a class="primary-button" href="#recipes">เลือกเมนูที่อยากทำ <span>→</span></a>
+      </div>
+      <div class="hero-note">อาหารอร่อย เริ่มต้นจากความตั้งใจ</div>
+    </section>
+
+    <section class="section container" id="recipes">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">OUR RECIPES</p>
+          <h2>เมนูแนะนำ <span>4 เมนู</span></h2>
+          <p class="section-subtitle">เลือกเมนูเพื่อดูวัตถุดิบและวิธีทำอย่างละเอียด</p>
+        </div>
+        <label class="search-box">
+          <span>⌕</span>
+          <input type="search" id="recipeSearch" placeholder="ค้นหาเมนู..." aria-label="ค้นหาเมนูอาหาร">
+        </label>
+      </div>
+
+      <div class="recipe-grid" id="recipeGrid">
+        <article class="recipe-card" data-name="ผัดกะเพราไก่">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=900&q=85" alt="ผัดกะเพราไก่เสิร์ฟพร้อมข้าวสวย">
+          <div class="card-body">
+            <div class="card-meta"><span>🍳 เมนูจานเดียว</span><span>⏱ 20 นาที</span></div>
+            <h3>ผัดกะเพราไก่</h3>
+            <p>เมนูจานโปรด รสชาติเผ็ดหอมใบกะเพรา ทำง่ายและใช้เวลาไม่นาน</p>
+            <button class="detail-button" data-target="recipe1" aria-expanded="false">ดูสูตรอาหาร <span>＋</span></button>
+          </div>
+        </article>
+
+        <article class="recipe-card" data-name="ต้มยำกุ้ง">
+          <img src="https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=900&q=85" alt="ต้มยำกุ้งน้ำใส">
+          <div class="card-body">
+            <div class="card-meta"><span>🥣 เมนูแกงและซุป</span><span>⏱ 30 นาที</span></div>
+            <h3>ต้มยำกุ้ง</h3>
+            <p>ซุปไทยรสเปรี้ยวเผ็ด หอมสมุนไพรอย่างตะไคร้ ข่า และใบมะกรูด</p>
+            <button class="detail-button" data-target="recipe2" aria-expanded="false">ดูสูตรอาหาร <span>＋</span></button>
+          </div>
+        </article>
+
+        <article class="recipe-card" data-name="แกงเขียวหวานไก่">
+          <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=85" alt="แกงเขียวหวานไก่ในชาม">
+          <div class="card-body">
+            <div class="card-meta"><span>🍲 เมนูแกง</span><span>⏱ 35 นาที</span></div>
+            <h3>แกงเขียวหวานไก่</h3>
+            <p>แกงกะทิเข้มข้น หอมเครื่องแกง รสกลมกล่อม รับประทานกับข้าวสวยหรือขนมจีน</p>
+            <button class="detail-button" data-target="recipe3" aria-expanded="false">ดูสูตรอาหาร <span>＋</span></button>
+          </div>
+        </article>
+
+        <article class="recipe-card" data-name="ข้าวเหนียวมะม่วง">
+          <img src="https://images.unsplash.com/photo-1624300629298-e9de39c13be5?auto=format&fit=crop&w=900&q=85" alt="ข้าวเหนียวมะม่วงราดกะทิ">
+          <div class="card-body">
+            <div class="card-meta"><span>🥭 ของหวาน</span><span>⏱ 45 นาที</span></div>
+            <h3>ข้าวเหนียวมะม่วง</h3>
+            <p>ของหวานไทยยอดนิยม ข้าวเหนียวมูนหวานมัน รับประทานคู่กับมะม่วงสุก</p>
+            <button class="detail-button" data-target="recipe4" aria-expanded="false">ดูสูตรอาหาร <span>＋</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>ไม่พบเมนูที่ค้นหา ลองพิมพ์ชื่อเมนูอื่นดูนะ</p>
+    </section>
+
+    <section class="recipe-details" id="recipeDetails">
+      <div class="container">
+        <div class="section-heading detail-heading">
+          <div><p class="eyebrow">COOKING GUIDE</p><h2>รายละเอียดสูตรอาหาร</h2></div>
+          <p class="section-subtitle">กดปุ่ม “ดูสูตรอาหาร” ในเมนูที่สนใจเพื่อเปิดรายละเอียด</p>
+        </div>
+
+        <article class="recipe-panel" id="recipe1">
+          <div class="recipe-panel-title"><span class="number">01</span><div><h3>ผัดกะเพราไก่</h3><p>สำหรับ 2 ที่ • ใช้เวลาประมาณ 20 นาที</p></div></div>
+          <div class="detail-columns">
+            <div><h4>วัตถุดิบ</h4><ul><li>เนื้อไก่สับ 250 กรัม</li><li>ใบกะเพรา 1 ถ้วย</li><li>กระเทียมสับ 1 ช้อนโต๊ะ</li><li>พริกสับตามชอบ</li><li>น้ำปลา 1 ช้อนโต๊ะ</li><li>ซอสหอยนางรม 1 ช้อนโต๊ะ</li><li>น้ำตาลเล็กน้อย และน้ำมันสำหรับผัด</li></ul></div>
+            <div><h4>วิธีทำ</h4><ol><li>ผสมน้ำปลา ซอสหอยนางรม และน้ำตาลเตรียมไว้</li><li>ตั้งกระทะใส่น้ำมัน ใส่กระเทียมและพริก ผัดจนมีกลิ่นหอม</li><li>ใส่ไก่สับ ผัดให้สุกทั่วถึง</li><li>เติมซอสที่เตรียมไว้ ผัดให้เข้ากัน</li><li>ใส่ใบกะเพรา คลุกเร็ว ๆ แล้วปิดไฟ เสิร์ฟพร้อมข้าวสวย</li></ol></div>
+          </div>
+        </article>
+
+        <article class="recipe-panel" id="recipe2">
+          <div class="recipe-panel-title"><span class="number">02</span><div><h3>ต้มยำกุ้ง</h3><p>สำหรับ 2–3 ที่ • ใช้เวลาประมาณ 30 นาที</p></div></div>
+          <div class="detail-columns">
+            <div><h4>วัตถุดิบ</h4><ul><li>กุ้งสด 250 กรัม</li><li>เห็ดฟาง 100 กรัม</li><li>ตะไคร้หั่นท่อน 2 ต้น</li><li>ข่าหั่นแว่น 5–6 แว่น</li><li>ใบมะกรูด 4 ใบ</li><li>น้ำปลา 2 ช้อนโต๊ะ</li><li>น้ำมะนาว 2 ช้อนโต๊ะ และพริกตามชอบ</li><li>น้ำเปล่า 3 ถ้วย</li></ul></div>
+            <div><h4>วิธีทำ</h4><ol><li>ต้มน้ำให้เดือด ใส่ตะไคร้ ข่า และใบมะกรูด</li><li>ใส่เห็ดลงไป ต้มจนเริ่มสุก</li><li>ใส่กุ้งและต้มจนกุ้งสุกพอดี</li><li>ปรุงรสด้วยน้ำปลาและพริก จากนั้นปิดไฟ</li><li>เติมน้ำมะนาว ชิมและปรับรสตามชอบก่อนเสิร์ฟ</li></ol></div>
+          </div>
+        </article>
+
+        <article class="recipe-panel" id="recipe3">
+          <div class="recipe-panel-title"><span class="number">03</span><div><h3>แกงเขียวหวานไก่</h3><p>สำหรับ 3 ที่ • ใช้เวลาประมาณ 35 นาที</p></div></div>
+          <div class="detail-columns">
+            <div><h4>วัตถุดิบ</h4><ul><li>เนื้อไก่หั่นชิ้น 300 กรัม</li><li>พริกแกงเขียวหวาน 2–3 ช้อนโต๊ะ</li><li>กะทิ 400 มิลลิลิตร</li><li>มะเขือเปราะ 5 ลูก</li><li>มะเขือพวง ½ ถ้วย</li><li>ใบโหระพา 1 ถ้วย</li><li>น้ำปลาและน้ำตาลปี๊บตามชอบ</li></ul></div>
+            <div><h4>วิธีทำ</h4><ol><li>แบ่งกะทิส่วนหนึ่งใส่หม้อ ตั้งไฟปานกลาง</li><li>ใส่พริกแกงเขียวหวาน ผัดจนหอม</li><li>ใส่เนื้อไก่ ผัดให้ด้านนอกเริ่มสุก</li><li>เติมกะทิที่เหลือและมะเขือ ต้มจนไก่สุก</li><li>ปรุงรสด้วยน้ำปลาและน้ำตาลปี๊บ ใส่ใบโหระพาก่อนปิดไฟ</li></ol></div>
+          </div>
+        </article>
+
+        <article class="recipe-panel" id="recipe4">
+          <div class="recipe-panel-title"><span class="number">04</span><div><h3>ข้าวเหนียวมะม่วง</h3><p>สำหรับ 2–3 ที่ • ใช้เวลาประมาณ 45 นาที (ไม่รวมเวลาแช่ข้าวเหนียว)</p></div></div>
+          <div class="detail-columns">
+            <div><h4>วัตถุดิบ</h4><ul><li>ข้าวเหนียวเขี้ยวงู 1 ถ้วย</li><li>กะทิ 1 ถ้วย</li><li>น้ำตาลทราย ½ ถ้วย</li><li>เกลือ ½ ช้อนชา</li><li>มะม่วงสุก 2 ลูก</li><li>งาขาวคั่วหรือถั่วทองสำหรับโรยหน้า</li></ul></div>
+            <div><h4>วิธีทำ</h4><ol><li>ล้างข้าวเหนียวและแช่น้ำอย่างน้อย 3 ชั่วโมง จากนั้นนึ่งจนสุก</li><li>อุ่นกะทิ น้ำตาล และเกลือด้วยไฟอ่อน คนจนน้ำตาลละลาย</li><li>เทกะทิส่วนใหญ่ลงในข้าวเหนียวร้อน ๆ คนให้เข้ากันและพักไว้ให้ซึม</li><li>ปอกมะม่วงสุกแล้วหั่นเป็นชิ้นพอดีคำ</li><li>ตักข้าวเหนียวใส่จาน วางมะม่วง ราดกะทิที่เหลือและโรยงา</li></ol></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-content">
+        <div><p class="eyebrow">ABOUT THAI KITCHEN</p><h2>อาหารไทย<br>มีเรื่องราวมากกว่ารสชาติ</h2></div>
+        <p>Thai Kitchen เป็นเว็บไซต์แนะนำสูตรอาหารไทยสำหรับคนที่อยากเริ่มต้นทำอาหาร เราคัดเลือกทั้งอาหารจานเดียว เมนูซุป เมนูแกง และของหวาน เพื่อให้ทุกคนได้ลองทำเมนูหลากหลายด้วยตัวเอง</p>
+      </div>
+    </section>
+
+    <section class="section container tips-section" id="tips">
+      <p class="eyebrow">KITCHEN NOTES</p>
+      <h2>เคล็ดลับก่อนเริ่มทำอาหาร</h2>
+      <div class="tips-grid">
+        <div class="tip"><span>01</span><h3>เตรียมวัตถุดิบ</h3><p>ล้าง หั่น และตวงวัตถุดิบให้พร้อมก่อนเริ่มปรุง จะช่วยให้ทำอาหารได้ต่อเนื่อง</p></div>
+        <div class="tip"><span>02</span><h3>ชิมและปรับรส</h3><p>ปริมาณเครื่องปรุงสามารถปรับได้ตามความชอบ ค่อย ๆ เติมและชิมทีละน้อย</p></div>
+        <div class="tip"><span>03</span><h3>คำนึงถึงความปลอดภัย</h3><p>ล้างมือและอุปกรณ์ให้สะอาด แยกเขียงของเนื้อดิบกับผัก และปรุงเนื้อสัตว์ให้สุกทั่วถึง</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="logo" href="#home"><span class="logo-mark">T</span> Thai Kitchen</a><p>ทำอาหารด้วยใจ แล้วแบ่งปันความอร่อย ♡</p><p class="copyright">© 2026 Thai Kitchen • Student Creative Web Project</p></div>
+  </footer>
+</body>
+</html>
